@@ -4,6 +4,7 @@ import Card from "./components/card";
 import Filter from "./components/filter";
 import Footer from "./components/footer";
 import Header from "./components/header";
+import Info from "./components/info";
 import "./index.css";
 
 createRoot(document.getElementById("root")!).render(
@@ -26,6 +27,7 @@ createRoot(document.getElementById("root")!).render(
             <Card title="Fundamentos do TailwindCSS" img="./TailwindCSS.png" />
           </div>
         </div>
+        <Info />
       </main>
       <Footer />
     </div>
